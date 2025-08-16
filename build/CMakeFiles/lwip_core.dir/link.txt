@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblwip_core.a CMakeFiles/lwip_core.dir/src/core/stack_manager.cpp.o CMakeFiles/lwip_core.dir/src/core/dns_resolver.cpp.o CMakeFiles/lwip_core.dir/src/core/event_loop.cpp.o CMakeFiles/lwip_core.dir/src/utils/buffer_pool.cpp.o CMakeFiles/lwip_core.dir/src/utils/config_parser.cpp.o CMakeFiles/lwip_core.dir/src/ip/icmp_packet.cpp.o CMakeFiles/lwip_core.dir/src/tcp/tcp_packet.cpp.o CMakeFiles/lwip_core.dir/src/tcp/tcp_manager.cpp.o CMakeFiles/lwip_core.dir/src/tcp/tcp_connection.cpp.o CMakeFiles/lwip_core.dir/src/udp/udp_packet.cpp.o
+/usr/bin/ranlib liblwip_core.a

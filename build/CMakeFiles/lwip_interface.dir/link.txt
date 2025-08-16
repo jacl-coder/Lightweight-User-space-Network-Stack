@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblwip_interface.a CMakeFiles/lwip_interface.dir/src/interface/network_interface.cpp.o CMakeFiles/lwip_interface.dir/src/interface/mock_interface.cpp.o
+/usr/bin/ranlib liblwip_interface.a
