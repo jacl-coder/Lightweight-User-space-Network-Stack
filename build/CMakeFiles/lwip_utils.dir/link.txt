@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblwip_utils.a CMakeFiles/lwip_utils.dir/src/utils/logger.cpp.o CMakeFiles/lwip_utils.dir/src/utils/inet_address.cpp.o
+/usr/bin/ranlib liblwip_utils.a

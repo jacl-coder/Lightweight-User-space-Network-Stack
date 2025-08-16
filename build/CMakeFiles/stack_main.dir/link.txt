@@ -1,0 +1,1 @@
+/usr/bin/c++ -Xlinker --dependency-file=CMakeFiles/stack_main.dir/link.d CMakeFiles/stack_main.dir/src/main.cpp.o -o stack_main  liblwip_interface.a liblwip_core.a liblwip_utils.a

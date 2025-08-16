@@ -37,6 +37,7 @@ private:
     void handle_udp_packet(const std::vector<uint8_t>& packet);
     
     std::thread receive_thread_;
+    std::thread event_loop_thread_;
     std::atomic<bool> running_{false};
     
     EventLoop event_loop_;
